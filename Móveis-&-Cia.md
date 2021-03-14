@@ -3,7 +3,7 @@ Autor: Lucca Dias Bartholomei - 31910017
 * Estagiário de suporte ao cliente em TI na Vivest;
 * Conhecimento em Python, C++, SQL Server, Microsoft Office, Internet em geral.
 
-Projeto
+**Projeto**
 
 O projeto baseia-se no planejamento e construção de um projeto de software para uma loja de móveis, com o objetivo de dinamizar a compra de produtos pelo cliente.
 
@@ -45,7 +45,9 @@ Atualiza dados - Entrada do pedido, e saída dos dados contidos no pedido para a
 
 Prepara pedido - Entrada do pedido, e saída do móvel comprado para a entrega.
 
-![](file:///C:/Users/lucca/Pictures/M%C3%B3veis_&_Cia.PNG)
+**Modelo de negócio:**
+
+![](https://lucid.app/publicSegments/view/7eb7954c-9a41-421a-bbfd-093c4084fb3c/image.jpeg)
 
  
    
