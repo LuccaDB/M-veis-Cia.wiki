@@ -6,6 +6,10 @@
 
 **Diagrama de Casos de Uso**
 
+![](https://lucid.app/publicSegments/view/9b16c6cb-5e80-4a88-b110-08848c8c6880/image.png)
+
+
+
 
 
  
